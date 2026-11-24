@@ -1,0 +1,37 @@
+{
+  "name": "Stellary 星页手账",
+  "short_name": "Stellary",
+  "description": "把真实手账带回一个可以阅读、搜索和收藏的空间。",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "landscape",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["lifestyle", "productivity"],
+  "background_color": "#f5ecd7",
+  "theme_color": "#8b9d77",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icons/stellary-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/stellary-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/stellary-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

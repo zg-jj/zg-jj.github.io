@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Stellary 星页手帐图标预览</title>
+  <desc id="desc">明亮奶油白背景上的薄荷绿与晴空蓝手帐线条，中间是一颗金色星星。</desc>
+
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF4"/>
+      <stop offset="1" stop-color="#FFF3D4"/>
+    </linearGradient>
+    <linearGradient id="mintPage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8E2BE"/>
+      <stop offset="1" stop-color="#6FC59B"/>
+    </linearGradient>
+    <linearGradient id="bluePage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A9DDF1"/>
+      <stop offset="1" stop-color="#73BFE3"/>
+    </linearGradient>
+    <linearGradient id="goldStar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE887"/>
+      <stop offset="1" stop-color="#F4BC3F"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#B8A77D" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect x="28" y="28" width="968" height="968" rx="214" fill="url(#paper)"/>
+  <path d="M108 768 C250 860 382 878 512 860 C645 878 780 860 916 768" fill="none" stroke="#E7F5F4" stroke-width="30" stroke-linecap="round" opacity="0.88"/>
+
+  <g filter="url(#shadow)">
+    <!-- Open journal pages: the two halves form the V from the sketch. -->
+    <path d="M512 690 C445 618 349 488 214 280 C207 268 219 252 233 258 C377 318 464 427 512 554 Z" fill="url(#mintPage)" stroke="#4AA77F" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M512 690 C579 618 675 488 810 280 C817 268 805 252 791 258 C647 318 560 427 512 554 Z" fill="url(#bluePage)" stroke="#4D9FC9" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M512 558 C485 602 485 650 512 690 C539 650 539 602 512 558 Z" fill="#E8C870" opacity="0.92"/>
+    <path d="M512 573 L512 690" stroke="#B18A47" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Page accents keep the mark legible at small sizes. -->
+    <path d="M278 318 C376 375 430 452 474 532" fill="none" stroke="#D7F2DF" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+    <path d="M746 318 C648 375 594 452 550 532" fill="none" stroke="#DDF3FA" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+
+    <!-- Star as the central Stellary cue. -->
+    <path d="M512 120 L544 214 L644 216 L564 274 L592 370 L512 314 L432 370 L460 274 L380 216 L480 214 Z" fill="url(#goldStar)" stroke="#D29A2E" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M512 151 L531 231 L610 235 L548 279 L570 340 L512 300 L454 340 L476 279 L414 235 L493 231 Z" fill="#FFF3A9" opacity="0.42"/>
+  </g>
+
+  <text x="512" y="842" text-anchor="middle" fill="#4E6F6A" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-style="italic" font-weight="700" letter-spacing="2">Stellary</text>
+  <path d="M348 875 C422 898 602 898 676 875" fill="none" stroke="#A9D7D5" stroke-width="8" stroke-linecap="round"/>
+</svg>

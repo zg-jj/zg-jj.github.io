@@ -1,0 +1,51 @@
+{
+  "unit": "cm",
+  "coordinateSystem": {
+    "up": "+Y",
+    "front": "+Z",
+    "deskScale": "0.021 world units per centimetre"
+  },
+  "objects": {
+    "star-person-pendant": {
+      "file": "star-person-pendant.glb",
+      "measurement": { "height": 10 },
+      "targetWorldSize": 0.21,
+      "anchor": "center"
+    },
+    "lamp": {
+      "file": "lamp.glb",
+      "measurement": { "height": 40 },
+      "targetWorldSize": 0.84,
+      "anchor": "bottom"
+    },
+    "pencil-case": {
+      "file": "pencil-case.glb",
+      "measurement": { "diameter": [8, 12], "height": [12, 18] },
+      "targetWorldSize": 0.38,
+      "anchor": "bottom"
+    },
+    "mini-vase": {
+      "file": "mini-vase.glb",
+      "measurement": { "vaseBodyHeight": 8 },
+      "targetWorldSize": 0.70,
+      "anchor": "bottom",
+      "note": "The target includes the flowers; the ceramic body remains approximately 8cm."
+    },
+    "cup-saucer": {
+      "file": "cup-saucer.glb",
+      "measurement": { "overall": 13 },
+      "targetWorldSize": 0.273,
+      "anchor": "bottom"
+    }
+  },
+  "wallDecor": {
+    "feltBoard": { "width": 80, "height": 60, "targetWorldSize": [1.68, 1.26] },
+    "calendar": { "source": "existing local calendar artwork" }
+  },
+  "journal": {
+    "source": "existing journal.glb",
+    "measurement": { "width": 9.5, "depth": 17.1 },
+    "targetWorldSize": [0.20, 0.36],
+    "anchor": "bottom"
+  }
+}
