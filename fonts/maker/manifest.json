@@ -1,0 +1,482 @@
+{
+  "fonts": [
+    {
+      "id": "font-001",
+      "label": "Angelitta",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\Angelitta.ttf",
+      "file": "/fonts/maker/english-fairytale/font-001.ttf"
+    },
+    {
+      "id": "font-002",
+      "label": "Kristen Curly YOFF",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\KristenCurlyYOFF.otf",
+      "file": "/fonts/maker/english-fairytale/font-002.otf"
+    },
+    {
+      "id": "font-003",
+      "label": "Mayhena",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\Mayhena.ttf",
+      "file": "/fonts/maker/english-fairytale/font-003.ttf"
+    },
+    {
+      "id": "font-004",
+      "label": "Melanie",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\melanie.ttf",
+      "file": "/fonts/maker/english-fairytale/font-004.ttf"
+    },
+    {
+      "id": "font-005",
+      "label": "Pretty On The Inside",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\poti.ttf",
+      "file": "/fonts/maker/english-fairytale/font-005.ttf"
+    },
+    {
+      "id": "font-006",
+      "label": "RoseWater",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\ROSEW___.TTF",
+      "file": "/fonts/maker/english-fairytale/font-006.ttf"
+    },
+    {
+      "id": "font-007",
+      "label": "Sweet Dreams",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\Sweet Dreams.ttf",
+      "file": "/fonts/maker/english-fairytale/font-007.ttf"
+    },
+    {
+      "id": "font-008",
+      "label": "WhimsyWischy",
+      "category": "英文字体童话风",
+      "original": "英文字体童话风\\字体文件\\WhimsyWischy 2.ttf",
+      "file": "/fonts/maker/english-fairytale/font-008.ttf"
+    },
+    {
+      "id": "font-009",
+      "label": "黄油拾叁体",
+      "category": "中文字体手写风",
+      "original": "中文字体手写风\\黄油拾叁体.ttf",
+      "file": "/fonts/maker/chinese-handwriting/font-009.ttf"
+    },
+    {
+      "id": "font-010",
+      "label": "a Auto Signature",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\a Auto Signature.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-010.ttf"
+    },
+    {
+      "id": "font-011",
+      "label": "Aa台灣漢字心動信號（非商用）",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Aa台灣漢字心動信號AaTWHZXDXH.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-011.ttf"
+    },
+    {
+      "id": "font-012",
+      "label": "Aa飞鸟集（非商用）",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Aa飞鸟集AaFeiNiaoJi.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-012.ttf"
+    },
+    {
+      "id": "font-013",
+      "label": "Adam",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Adam-Medium.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-013.ttf"
+    },
+    {
+      "id": "font-014",
+      "label": "Adobe Caslon",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Adobe Caslon.otf",
+      "file": "/fonts/maker/chinese-cinema/font-014.otf"
+    },
+    {
+      "id": "font-015",
+      "label": "Antro Vectra",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Antro Vectra.otf",
+      "file": "/fonts/maker/chinese-cinema/font-015.otf"
+    },
+    {
+      "id": "font-016",
+      "label": "Apple Garamond Light",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\AppleGaramond-Light.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-016.ttf"
+    },
+    {
+      "id": "font-017",
+      "label": "Averia",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Averia-LightItalic.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-017.ttf"
+    },
+    {
+      "id": "font-018",
+      "label": "DK Carbonara",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\DK Carbonara.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-018.ttf"
+    },
+    {
+      "id": "font-019",
+      "label": "Ek Mukta",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Ek Mukta.otf",
+      "file": "/fonts/maker/chinese-cinema/font-019.otf"
+    },
+    {
+      "id": "font-020",
+      "label": "Figuerola",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Figuerola.otf",
+      "file": "/fonts/maker/chinese-cinema/font-020.otf"
+    },
+    {
+      "id": "font-021",
+      "label": "Javacom",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Javacom.otf",
+      "file": "/fonts/maker/chinese-cinema/font-021.otf"
+    },
+    {
+      "id": "font-022",
+      "label": "Magneta",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Magneta-Th.otf",
+      "file": "/fonts/maker/chinese-cinema/font-022.otf"
+    },
+    {
+      "id": "font-023",
+      "label": "Millionaire",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Millionaire-Roman.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-023.ttf"
+    },
+    {
+      "id": "font-024",
+      "label": "Millionaire",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Millionaire-Script.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-024.ttf"
+    },
+    {
+      "id": "font-025",
+      "label": "modernline - Personal Use",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\modernline.otf",
+      "file": "/fonts/maker/chinese-cinema/font-025.otf"
+    },
+    {
+      "id": "font-026",
+      "label": "Montserrat",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Montserrat-Medium.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-026.ttf"
+    },
+    {
+      "id": "font-027",
+      "label": "Naturaliste",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Naturaliste-常规.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-027.ttf"
+    },
+    {
+      "id": "font-028",
+      "label": "Orwell",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Orwell.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-028.ttf"
+    },
+    {
+      "id": "font-029",
+      "label": "Rector",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\rector-regular.otf",
+      "file": "/fonts/maker/chinese-cinema/font-029.otf"
+    },
+    {
+      "id": "font-030",
+      "label": "Retro Signature",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\RetroSignature.otf",
+      "file": "/fonts/maker/chinese-cinema/font-030.otf"
+    },
+    {
+      "id": "font-031",
+      "label": "Sackers Gothic Heavy",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Sackers Gothic Heavy.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-031.ttf"
+    },
+    {
+      "id": "font-032",
+      "label": "Samudera",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Samudera.otf",
+      "file": "/fonts/maker/chinese-cinema/font-032.otf"
+    },
+    {
+      "id": "font-033",
+      "label": "Sanford",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Sanford.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-033.ttf"
+    },
+    {
+      "id": "font-034",
+      "label": "Silk Serif",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Silk Serif Light.otf",
+      "file": "/fonts/maker/chinese-cinema/font-034.otf"
+    },
+    {
+      "id": "font-035",
+      "label": "Solenizant",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Solenizant Light.otf",
+      "file": "/fonts/maker/chinese-cinema/font-035.otf"
+    },
+    {
+      "id": "font-036",
+      "label": "The Skinny",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\TheSkinny.otf",
+      "file": "/fonts/maker/chinese-cinema/font-036.otf"
+    },
+    {
+      "id": "font-037",
+      "label": "Waiting on the Bridge",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Waiting on the Bridge.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-037.ttf"
+    },
+    {
+      "id": "font-038",
+      "label": "Yellova Signature",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Yellova Signature.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-038.ttf"
+    },
+    {
+      "id": "font-039",
+      "label": "zai Olivetti Lettera 22 Typewriter",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\zai Olivetti Lettera.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-039.ttf"
+    },
+    {
+      "id": "font-040",
+      "label": "Zangezi04",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\Zangezi04-Light.otf",
+      "file": "/fonts/maker/chinese-cinema/font-040.otf"
+    },
+    {
+      "id": "font-041",
+      "label": "义启童真体",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\义启童真体iekietongzhenti.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-041.ttf"
+    },
+    {
+      "id": "font-042",
+      "label": "仕事メモ書き",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\仕事メモ書きShigotoMemogaki.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-042.ttf"
+    },
+    {
+      "id": "font-043",
+      "label": "REEJI-Xiaodou-SummerGBT-Flash",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\小豆岛夏夕空简繁REEJI-Xiaodou-Summer.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-043.ttf"
+    },
+    {
+      "id": "font-044",
+      "label": "REEJI-Xiaodou-UtopiaGBT-Flash",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\小豆岛桃源乡简繁-闪REEJI-Xiaodou-Utopia.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-044.ttf"
+    },
+    {
+      "id": "font-045",
+      "label": "wendaoxiayerijishouxieti",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\文道夏夜日记手写体wendaoxiayerijishouxieti.ttf",
+      "file": "/fonts/maker/chinese-cinema/font-045.ttf"
+    },
+    {
+      "id": "font-046",
+      "label": "槐序名家字体",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\槐序名家字体Huaixhj.TTF",
+      "file": "/fonts/maker/chinese-cinema/font-046.ttf"
+    },
+    {
+      "id": "font-047",
+      "label": "青柳疎石フォント2 OTF",
+      "category": "中文字体电影风",
+      "original": "中文字体电影风\\青柳疎石フォント2 AoyagiSosekiFont2.otf",
+      "file": "/fonts/maker/chinese-cinema/font-047.otf"
+    },
+    {
+      "id": "font-048",
+      "label": "Caprice",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\7款主字体\\Caprice.ttf",
+      "file": "/fonts/maker/retro-curves/font-048.ttf"
+    },
+    {
+      "id": "font-049",
+      "label": "Dots of Fun",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\7款主字体\\DotsofFun-Regular.otf",
+      "file": "/fonts/maker/retro-curves/font-049.otf"
+    },
+    {
+      "id": "font-050",
+      "label": "Foundry Font Pack",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\7款主字体\\Foundry-Font Pack.ttf",
+      "file": "/fonts/maker/retro-curves/font-050.ttf"
+    },
+    {
+      "id": "font-051",
+      "label": "Nursery Tale",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\7款主字体\\Nursery Tale.ttf",
+      "file": "/fonts/maker/retro-curves/font-051.ttf"
+    },
+    {
+      "id": "font-052",
+      "label": "SheDevil",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\7款主字体\\SheDevil.ttf",
+      "file": "/fonts/maker/retro-curves/font-052.ttf"
+    },
+    {
+      "id": "font-053",
+      "label": "Springwish Personal Use Only",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\7款主字体\\Springwish Personal Use Only.ttf",
+      "file": "/fonts/maker/retro-curves/font-053.ttf"
+    },
+    {
+      "id": "font-054",
+      "label": "Wishful Endings",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\7款主字体\\Wishful Endings.ttf",
+      "file": "/fonts/maker/retro-curves/font-054.ttf"
+    },
+    {
+      "id": "font-055",
+      "label": "Antro Vectra",
+      "category": "清新复古弯曲风",
+      "original": "清新复古弯曲风\\配套副标题字体\\Antro Vectra.otf",
+      "file": "/fonts/maker/retro-curves/font-055.otf"
+    }
+  ],
+  "backgrounds": [
+    {
+      "file": "cute-memo-01.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_1_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1534
+    },
+    {
+      "file": "cute-memo-02.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_2_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1503
+    },
+    {
+      "file": "cute-memo-03.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_3_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1702
+    },
+    {
+      "file": "cute-memo-04.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_4_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1534
+    },
+    {
+      "file": "cute-memo-05.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_5_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1530
+    },
+    {
+      "file": "cute-memo-06.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_6_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1698
+    },
+    {
+      "file": "cute-memo-07.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_7_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1543
+    },
+    {
+      "file": "cute-memo-08.jpg",
+      "category": "可爱古早便签",
+      "original": "No.279｜鼻涕干了·素材·可爱古早便签_8_鼻涕干了（素材版）_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1477
+    },
+    {
+      "file": "simple-bg-01.jpg",
+      "category": "简约手账背景",
+      "original": "做了一些简单的背景给画手帐的同学们_1_小心柑儿_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "file": "simple-bg-02.jpg",
+      "category": "简约手账背景",
+      "original": "做了一些简单的背景给画手帐的同学们_2_小心柑儿_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "file": "simple-bg-03.jpg",
+      "category": "简约手账背景",
+      "original": "做了一些简单的背景给画手帐的同学们_3_小心柑儿_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "file": "simple-bg-04.jpg",
+      "category": "简约手账背景",
+      "original": "做了一些简单的背景给画手帐的同学们_4_小心柑儿_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "file": "simple-bg-05.jpg",
+      "category": "简约手账背景",
+      "original": "做了一些简单的背景给画手帐的同学们_5_小心柑儿_来自小红书网页版.jpg",
+      "width": 1080,
+      "height": 1440
+    }
+  ]
+}

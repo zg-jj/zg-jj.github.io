@@ -1,6 +1,6 @@
 // Cache the installable app shell and its public assets. Older Stellary shell
 // caches are retired on activation when the cache revision changes.
-const CACHE_NAME = 'stellary-shell-v8-media-url-fix'
+const CACHE_NAME = 'stellary-shell-v9-team-showcase-seed'
 const SHELL_URLS = [
   '/',
   '/index.html',
